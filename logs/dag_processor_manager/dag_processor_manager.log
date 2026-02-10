@@ -1,0 +1,888 @@
+[2026-02-09T20:03:46.849+0000] {manager.py:470} INFO - Processing files using up to 2 processes at a time 
+[2026-02-09T20:03:46.851+0000] {manager.py:471} INFO - Process each file at most once every 30 seconds
+[2026-02-09T20:03:46.851+0000] {manager.py:472} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-02-09T20:03:46.852+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-02-09T20:03:46.854+0000] {manager.py:740} INFO - There are 0 files in /opt/airflow/dags
+[2026-02-09T20:08:47.588+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-02-09T20:08:47.617+0000] {manager.py:740} INFO - There are 0 files in /opt/airflow/dags
+[2026-02-09T20:19:29.207+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-02-09T20:19:29.238+0000] {manager.py:740} INFO - There are 0 files in /opt/airflow/dags
+[2026-02-09T20:23:26.363+0000] {manager.py:452} INFO - Exiting gracefully upon receiving signal 15
+[2026-02-09T20:26:19.364+0000] {manager.py:470} INFO - Processing files using up to 2 processes at a time 
+[2026-02-09T20:26:19.365+0000] {manager.py:471} INFO - Process each file at most once every 30 seconds
+[2026-02-09T20:26:19.367+0000] {manager.py:472} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-02-09T20:26:19.368+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-02-09T20:26:19.370+0000] {manager.py:740} INFO - There are 0 files in /opt/airflow/dags
+[2026-02-09T20:31:19.556+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-02-09T20:31:19.640+0000] {manager.py:740} INFO - There are 0 files in /opt/airflow/dags
+[2026-02-09T20:48:08.233+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-02-09T20:48:08.242+0000] {manager.py:740} INFO - There are 0 files in /opt/airflow/dags
+[2026-02-09T20:57:29.411+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-02-09T20:57:29.415+0000] {manager.py:740} INFO - There are 0 files in /opt/airflow/dags
+[2026-02-09T21:02:29.708+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-02-09T21:02:29.715+0000] {manager.py:740} INFO - There are 0 files in /opt/airflow/dags
+[2026-02-09T21:40:24.445+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-02-09T21:40:24.453+0000] {manager.py:740} INFO - There are 0 files in /opt/airflow/dags
+[2026-02-09T21:42:39.478+0000] {manager.py:452} INFO - Exiting gracefully upon receiving signal 15
+[2026-02-10T01:19:25.831+0000] {manager.py:470} INFO - Processing files using up to 2 processes at a time 
+[2026-02-10T01:19:25.833+0000] {manager.py:471} INFO - Process each file at most once every 30 seconds
+[2026-02-10T01:19:25.833+0000] {manager.py:472} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-02-10T01:19:25.834+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-02-10T01:19:25.847+0000] {manager.py:740} INFO - There are 1 files in /opt/airflow/dags
+[2026-02-10T01:19:26.253+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  ----------
+/opt/airflow/dags/credit_card_clustering_pipeline.py     93  0.08s             0           0
+================================================================================
+[2026-02-10T01:19:56.549+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py    100  0.01s             0           1  0.10s           2026-02-10T01:19:26
+================================================================================
+[2026-02-10T01:20:27.241+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py    107  0.02s             0           1  0.13s           2026-02-10T01:19:56
+================================================================================
+[2026-02-10T01:20:57.665+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py    114  0.02s             0           1  0.24s           2026-02-10T01:20:27
+================================================================================
+[2026-02-10T01:21:27.979+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py    121  0.01s             0           1  0.11s           2026-02-10T01:20:57
+================================================================================
+[2026-02-10T01:21:58.337+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py    128  0.02s             0           1  0.11s           2026-02-10T01:21:28
+================================================================================
+[2026-02-10T01:22:19.199+0000] {manager.py:452} INFO - Exiting gracefully upon receiving signal 15
+[2026-02-10T01:23:54.748+0000] {manager.py:470} INFO - Processing files using up to 2 processes at a time 
+[2026-02-10T01:23:54.754+0000] {manager.py:471} INFO - Process each file at most once every 30 seconds
+[2026-02-10T01:23:54.755+0000] {manager.py:472} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-02-10T01:23:54.755+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-02-10T01:23:54.768+0000] {manager.py:740} INFO - There are 1 files in /opt/airflow/dags
+[2026-02-10T01:23:54.972+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  ----------
+/opt/airflow/dags/credit_card_clustering_pipeline.py     83  0.11s             0           0
+================================================================================
+[2026-02-10T01:24:25.299+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py     90  0.02s             0           1  0.15s           2026-02-10T01:23:55
+================================================================================
+[2026-02-10T01:24:55.643+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py     97  0.01s             0           1  0.12s           2026-02-10T01:24:25
+================================================================================
+[2026-02-10T01:25:25.953+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py    104  0.01s             0           1  0.06s           2026-02-10T01:24:55
+================================================================================
+[2026-02-10T01:25:56.311+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py    111  0.01s             0           1  0.07s           2026-02-10T01:25:26
+================================================================================
+[2026-02-10T01:26:26.732+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py    118  0.02s             0           1  0.06s           2026-02-10T01:25:56
+================================================================================
+[2026-02-10T01:26:57.264+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py    125  0.02s             0           1  0.08s           2026-02-10T01:26:26
+================================================================================
+[2026-02-10T01:27:24.919+0000] {manager.py:452} INFO - Exiting gracefully upon receiving signal 15
+[2026-02-10T01:35:53.466+0000] {manager.py:470} INFO - Processing files using up to 2 processes at a time 
+[2026-02-10T01:35:53.467+0000] {manager.py:471} INFO - Process each file at most once every 30 seconds
+[2026-02-10T01:35:53.467+0000] {manager.py:472} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-02-10T01:35:53.467+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-02-10T01:35:53.474+0000] {manager.py:740} INFO - There are 1 files in /opt/airflow/dags
+[2026-02-10T01:35:53.665+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  ----------
+/opt/airflow/dags/credit_card_clustering_pipeline.py     94  0.10s             0           0
+================================================================================
+[2026-02-10T01:36:23.949+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py    101  0.01s             0           1  0.12s           2026-02-10T01:35:53
+================================================================================
+[2026-02-10T01:36:54.903+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py    108  0.01s             0           1  0.08s           2026-02-10T01:36:24
+================================================================================
+[2026-02-10T01:39:26.787+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.08s           2026-02-10T01:38:58
+================================================================================
+[2026-02-10T01:39:57.179+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.10s           2026-02-10T01:39:28
+================================================================================
+[2026-02-10T01:40:27.571+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.10s           2026-02-10T01:39:59
+================================================================================
+[2026-02-10T01:40:53.894+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-02-10T01:40:53.915+0000] {manager.py:740} INFO - There are 1 files in /opt/airflow/dags
+[2026-02-10T01:40:57.968+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.15s           2026-02-10T01:40:29
+================================================================================
+[2026-02-10T01:41:28.443+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.13s           2026-02-10T01:41:00
+================================================================================
+[2026-02-10T01:41:58.836+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.15s           2026-02-10T01:41:30
+================================================================================
+[2026-02-10T01:42:29.136+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.09s           2026-02-10T01:42:00
+================================================================================
+[2026-02-10T01:42:59.434+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.08s           2026-02-10T01:42:31
+================================================================================
+[2026-02-10T01:43:29.812+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.11s           2026-02-10T01:43:01
+================================================================================
+[2026-02-10T01:44:00.147+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.07s           2026-02-10T01:43:31
+================================================================================
+[2026-02-10T01:44:30.558+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.14s           2026-02-10T01:44:02
+================================================================================
+[2026-02-10T01:45:01.498+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.07s           2026-02-10T01:44:32
+================================================================================
+[2026-02-10T01:45:31.881+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.10s           2026-02-10T01:45:03
+================================================================================
+[2026-02-10T01:45:54.102+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-02-10T01:45:54.121+0000] {manager.py:740} INFO - There are 1 files in /opt/airflow/dags
+[2026-02-10T01:46:02.204+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.08s           2026-02-10T01:45:33
+================================================================================
+[2026-02-10T01:46:32.545+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.17s           2026-02-10T01:46:04
+================================================================================
+[2026-02-10T01:47:03.001+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.12s           2026-02-10T01:46:34
+================================================================================
+[2026-02-10T01:47:33.317+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.11s           2026-02-10T01:47:05
+================================================================================
+[2026-02-10T01:48:03.660+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.08s           2026-02-10T01:47:35
+================================================================================
+[2026-02-10T01:48:34.033+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.08s           2026-02-10T01:48:05
+================================================================================
+[2026-02-10T01:49:04.402+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.11s           2026-02-10T01:48:36
+================================================================================
+[2026-02-10T01:49:34.723+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.11s           2026-02-10T01:49:06
+================================================================================
+[2026-02-10T01:50:05.015+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.08s           2026-02-10T01:49:36
+================================================================================
+[2026-02-10T01:50:35.468+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.18s           2026-02-10T01:50:07
+================================================================================
+[2026-02-10T01:50:54.702+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-02-10T01:50:54.718+0000] {manager.py:740} INFO - There are 1 files in /opt/airflow/dags
+[2026-02-10T01:51:05.827+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.08s           2026-02-10T01:50:37
+================================================================================
+[2026-02-10T01:51:36.185+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.13s           2026-02-10T01:51:07
+================================================================================
+[2026-02-10T01:52:06.535+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.09s           2026-02-10T01:51:38
+================================================================================
+[2026-02-10T01:52:36.883+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.08s           2026-02-10T01:52:08
+================================================================================
+[2026-02-10T01:53:07.229+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.08s           2026-02-10T01:52:39
+================================================================================
+[2026-02-10T01:54:47.595+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.12s           2026-02-10T01:54:38
+================================================================================
+[2026-02-10T01:55:18.156+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.18s           2026-02-10T01:55:09
+================================================================================
+[2026-02-10T01:55:48.701+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.20s           2026-02-10T01:55:39
+================================================================================
+[2026-02-10T01:55:54.770+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-02-10T01:55:54.784+0000] {manager.py:740} INFO - There are 1 files in /opt/airflow/dags
+[2026-02-10T01:56:19.105+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.14s           2026-02-10T01:56:10
+================================================================================
+[2026-02-10T01:56:49.662+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.12s           2026-02-10T01:56:40
+================================================================================
+[2026-02-10T01:57:20.091+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.14s           2026-02-10T01:57:11
+================================================================================
+[2026-02-10T01:57:50.505+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.13s           2026-02-10T01:57:41
+================================================================================
+[2026-02-10T01:58:20.869+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.13s           2026-02-10T01:58:11
+================================================================================
+[2026-02-10T01:58:51.272+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.08s           2026-02-10T01:58:42
+================================================================================
+[2026-02-10T01:58:57.756+0000] {manager.py:452} INFO - Exiting gracefully upon receiving signal 15
+[2026-02-10T02:08:33.382+0000] {manager.py:470} INFO - Processing files using up to 2 processes at a time 
+[2026-02-10T02:08:33.382+0000] {manager.py:471} INFO - Process each file at most once every 30 seconds
+[2026-02-10T02:08:33.384+0000] {manager.py:472} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-02-10T02:08:33.386+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-02-10T02:08:33.394+0000] {manager.py:740} INFO - There are 1 files in /opt/airflow/dags
+[2026-02-10T02:08:33.477+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  ----------
+/opt/airflow/dags/credit_card_clustering_pipeline.py     81  0.04s             0           0
+================================================================================
+[2026-02-10T02:09:03.797+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py     88  0.01s             0           1  0.07s           2026-02-10T02:08:33
+================================================================================
+[2026-02-10T02:09:34.105+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py     95  0.01s             0           1  0.08s           2026-02-10T02:09:03
+================================================================================
+[2026-02-10T02:10:04.392+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py    102  0.01s             0           1  0.05s           2026-02-10T02:09:34
+================================================================================
+[2026-02-10T02:10:34.700+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py    109  0.01s             0           1  0.09s           2026-02-10T02:10:04
+================================================================================
+[2026-02-10T02:11:07.934+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.08s           2026-02-10T02:11:04
+================================================================================
+[2026-02-10T02:11:38.244+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.08s           2026-02-10T02:11:35
+================================================================================
+[2026-02-10T02:12:08.522+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.08s           2026-02-10T02:12:05
+================================================================================
+[2026-02-10T02:12:38.741+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.07s           2026-02-10T02:12:35
+================================================================================
+[2026-02-10T02:13:09.030+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.10s           2026-02-10T02:13:06
+================================================================================
+[2026-02-10T02:13:34.258+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-02-10T02:13:34.275+0000] {manager.py:740} INFO - There are 1 files in /opt/airflow/dags
+[2026-02-10T02:13:39.366+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.11s           2026-02-10T02:13:36
+================================================================================
+[2026-02-10T02:14:09.514+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.15s           2026-02-10T02:14:06
+================================================================================
+[2026-02-10T02:16:54.764+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.08s           2026-02-10T02:16:37
+================================================================================
+[2026-02-10T02:17:25.081+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.08s           2026-02-10T02:17:07
+================================================================================
+[2026-02-10T02:17:55.579+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.13s           2026-02-10T02:17:38
+================================================================================
+[2026-02-10T02:18:25.960+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.07s           2026-02-10T02:18:08
+================================================================================
+[2026-02-10T02:18:35.125+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-02-10T02:18:35.138+0000] {manager.py:740} INFO - There are 1 files in /opt/airflow/dags
+[2026-02-10T02:18:56.464+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.12s           2026-02-10T02:18:39
+================================================================================
+[2026-02-10T02:19:26.833+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.11s           2026-02-10T02:19:09
+================================================================================
+[2026-02-10T02:19:57.196+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.11s           2026-02-10T02:19:40
+================================================================================
+[2026-02-10T02:20:27.578+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.11s           2026-02-10T02:20:10
+================================================================================
+[2026-02-10T02:20:57.867+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.10s           2026-02-10T02:20:40
+================================================================================
+[2026-02-10T02:21:28.262+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           0           1  0.11s           2026-02-10T02:21:25
+================================================================================
+[2026-02-10T02:21:52.986+0000] {manager.py:452} INFO - Exiting gracefully upon receiving signal 15
+[2026-02-10T02:22:15.918+0000] {manager.py:470} INFO - Processing files using up to 2 processes at a time 
+[2026-02-10T02:22:15.919+0000] {manager.py:471} INFO - Process each file at most once every 30 seconds
+[2026-02-10T02:22:15.920+0000] {manager.py:472} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-02-10T02:22:15.921+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-02-10T02:22:15.935+0000] {manager.py:740} INFO - There are 1 files in /opt/airflow/dags
+[2026-02-10T02:22:16.035+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  ----------
+/opt/airflow/dags/credit_card_clustering_pipeline.py     64  0.05s             0           0
+================================================================================
+[2026-02-10T02:22:46.262+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           1           0  3.73s           2026-02-10T02:22:19
+================================================================================
+[2026-02-10T02:23:16.480+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           1           0  1.31s           2026-02-10T02:22:51
+================================================================================
+[2026-02-10T02:23:46.598+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           1           0  1.86s           2026-02-10T02:23:23
+================================================================================
+[2026-02-10T02:24:16.985+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           1           0  1.42s           2026-02-10T02:23:55
+================================================================================
+[2026-02-10T02:24:47.602+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           1           0  2.63s           2026-02-10T02:24:27
+================================================================================
+[2026-02-10T02:25:17.622+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           1           0  1.42s           2026-02-10T02:24:59
+================================================================================
+[2026-02-10T02:25:47.830+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           1           0  2.05s           2026-02-10T02:25:31
+================================================================================
+[2026-02-10T02:26:18.150+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           1           0  1.46s           2026-02-10T02:26:03
+================================================================================
+[2026-02-10T02:26:48.265+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           1           0  1.42s           2026-02-10T02:26:35
+================================================================================
+[2026-02-10T02:27:16.503+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-02-10T02:27:16.518+0000] {manager.py:740} INFO - There are 1 files in /opt/airflow/dags
+[2026-02-10T02:27:18.557+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           1           0  1.47s           2026-02-10T02:27:06
+================================================================================
+[2026-02-10T02:27:49.041+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           1           0  1.53s           2026-02-10T02:27:38
+================================================================================
+[2026-02-10T02:28:19.135+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           1           0  1.50s           2026-02-10T02:28:10
+================================================================================
+[2026-02-10T02:28:49.431+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           1           0  1.47s           2026-02-10T02:28:41
+================================================================================
+[2026-02-10T02:29:20.088+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           1           0  1.96s           2026-02-10T02:29:14
+================================================================================
+[2026-02-10T02:30:10.427+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           1           0  2.32s           2026-02-10T02:30:00
+================================================================================
+[2026-02-10T02:30:40.700+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           1           0  1.93s           2026-02-10T02:30:32
+================================================================================
+[2026-02-10T02:31:11.322+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           1           0  2.14s           2026-02-10T02:31:05
+================================================================================
+[2026-02-10T02:31:41.415+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           1           0  1.70s           2026-02-10T02:31:37
+================================================================================
+[2026-02-10T02:32:12.038+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           1           0  1.60s           2026-02-10T02:32:09
+================================================================================
+[2026-02-10T02:32:17.101+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-02-10T02:32:17.112+0000] {manager.py:740} INFO - There are 1 files in /opt/airflow/dags
+[2026-02-10T02:32:42.606+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           1           0  1.67s           2026-02-10T02:32:41
+================================================================================
+[2026-02-10T02:33:12.856+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           1           0  1.47s           2026-02-10T02:33:12
+================================================================================
+[2026-02-10T02:33:43.166+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py    412  0.02s             1           0  1.47s           2026-02-10T02:33:12
+================================================================================
+[2026-02-10T02:34:13.493+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           1           0  1.43s           2026-02-10T02:33:44
+================================================================================
+[2026-02-10T02:34:43.645+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           1           0  1.52s           2026-02-10T02:34:16
+================================================================================
+[2026-02-10T02:35:13.942+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           1           0  1.44s           2026-02-10T02:34:48
+================================================================================
+[2026-02-10T02:35:44.252+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/credit_card_clustering_pipeline.py                           1           0  1.60s           2026-02-10T02:35:19
+================================================================================
+[2026-02-10T02:35:56.316+0000] {manager.py:452} INFO - Exiting gracefully upon receiving signal 15

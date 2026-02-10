@@ -1,0 +1,24 @@
+[2026-02-10T02:25:40.171+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-02-10T02:25:40.193+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: credit_card_clustering_pipeline.load_model_task manual__2026-02-10T02:25:27.310443+00:00 [queued]>
+[2026-02-10T02:25:40.202+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: credit_card_clustering_pipeline.load_model_task manual__2026-02-10T02:25:27.310443+00:00 [queued]>
+[2026-02-10T02:25:40.202+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-02-10T02:25:40.211+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): load_model_task> on 2026-02-10 02:25:27.310443+00:00
+[2026-02-10T02:25:40.225+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61: DeprecationWarning: This process (pid=323) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2026-02-10T02:25:40.226+0000] {standard_task_runner.py:63} INFO - Started process 333 to run task
+[2026-02-10T02:25:40.227+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'credit_card_clustering_pipeline', 'load_model_task', 'manual__2026-02-10T02:25:27.310443+00:00', '--job-id', '15', '--raw', '--subdir', 'DAGS_FOLDER/credit_card_clustering_pipeline.py', '--cfg-path', '/tmp/tmpu0aq2l8e']
+[2026-02-10T02:25:40.229+0000] {standard_task_runner.py:91} INFO - Job 15: Subtask load_model_task
+[2026-02-10T02:25:40.265+0000] {task_command.py:426} INFO - Running <TaskInstance: credit_card_clustering_pipeline.load_model_task manual__2026-02-10T02:25:27.310443+00:00 [running]> on host 2b833447f82c
+[2026-02-10T02:25:40.338+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='rahimunisa' AIRFLOW_CTX_DAG_ID='credit_card_clustering_pipeline' AIRFLOW_CTX_TASK_ID='load_model_task' AIRFLOW_CTX_EXECUTION_DATE='2026-02-10T02:25:27.310443+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-02-10T02:25:27.310443+00:00'
+[2026-02-10T02:25:40.339+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-02-10T02:25:40.356+0000] {logging_mixin.py:188} INFO - Optimal number of clusters (elbow): 4
+[2026-02-10T02:25:40.367+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/sklearn/utils/validation.py:2684: UserWarning: X has feature names, but MiniBatchKMeans was fitted without feature names
+  warnings.warn(
+
+[2026-02-10T02:25:40.392+0000] {python.py:237} INFO - Done. Returned value was: 3
+[2026-02-10T02:25:40.392+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-02-10T02:25:40.421+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=credit_card_clustering_pipeline, task_id=load_model_task, run_id=manual__2026-02-10T02:25:27.310443+00:00, execution_date=20260210T022527, start_date=20260210T022540, end_date=20260210T022540
+[2026-02-10T02:25:40.453+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-02-10T02:25:40.464+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-02-10T02:25:40.465+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

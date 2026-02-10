@@ -1,0 +1,20 @@
+[2026-02-10T02:25:37.221+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-02-10T02:25:37.240+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: credit_card_clustering_pipeline.build_save_model_task manual__2026-02-10T02:25:27.310443+00:00 [queued]>
+[2026-02-10T02:25:37.246+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: credit_card_clustering_pipeline.build_save_model_task manual__2026-02-10T02:25:27.310443+00:00 [queued]>
+[2026-02-10T02:25:37.246+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-02-10T02:25:37.255+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): build_save_model_task> on 2026-02-10 02:25:27.310443+00:00
+[2026-02-10T02:25:37.293+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61: DeprecationWarning: This process (pid=289) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2026-02-10T02:25:37.295+0000] {standard_task_runner.py:63} INFO - Started process 299 to run task
+[2026-02-10T02:25:37.295+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'credit_card_clustering_pipeline', 'build_save_model_task', 'manual__2026-02-10T02:25:27.310443+00:00', '--job-id', '14', '--raw', '--subdir', 'DAGS_FOLDER/credit_card_clustering_pipeline.py', '--cfg-path', '/tmp/tmpykijig6y']
+[2026-02-10T02:25:37.299+0000] {standard_task_runner.py:91} INFO - Job 14: Subtask build_save_model_task
+[2026-02-10T02:25:37.382+0000] {task_command.py:426} INFO - Running <TaskInstance: credit_card_clustering_pipeline.build_save_model_task manual__2026-02-10T02:25:27.310443+00:00 [running]> on host 2b833447f82c
+[2026-02-10T02:25:37.521+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='rahimunisa' AIRFLOW_CTX_DAG_ID='credit_card_clustering_pipeline' AIRFLOW_CTX_TASK_ID='build_save_model_task' AIRFLOW_CTX_EXECUTION_DATE='2026-02-10T02:25:27.310443+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-02-10T02:25:27.310443+00:00'
+[2026-02-10T02:25:37.523+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-02-10T02:25:37.823+0000] {python.py:237} INFO - Done. Returned value was: [250.78814446067, 130.6693445186583, 97.31902049971201, 75.62009259576261, 63.03702253966631, 59.8667151801947, 55.048393709811116, 48.69520694778457, 46.17907257197814, 49.522431232375524, 46.26777184119363, 38.28243267017868, 36.2440228187059, 48.1720462908928]
+[2026-02-10T02:25:37.823+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-02-10T02:25:37.843+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=credit_card_clustering_pipeline, task_id=build_save_model_task, run_id=manual__2026-02-10T02:25:27.310443+00:00, execution_date=20260210T022527, start_date=20260210T022537, end_date=20260210T022537
+[2026-02-10T02:25:37.903+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-02-10T02:25:37.953+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-02-10T02:25:37.954+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
