@@ -1,11 +1,11 @@
-###Airflow Credit Card Clustering Lab
+### Airflow Credit Card Clustering Lab
 This project runs an Apache Airflow DAG to perform customer clustering on credit card data using Docker.
 
-#Prerequisites
+# Prerequisites
 Docker Desktop installed and running
 At least 4 GB RAM allocated to Docker
 
-#How to Run
+# How to Run
 1. Clone the repository
    
 ```
